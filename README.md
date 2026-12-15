@@ -28,3 +28,10 @@ Pede ao teu Muse para criar o espaço "Materiais das 22 Piscinas" com a estrutur
 - "Estão todos os equipamentos na casa de máquinas" = bomba de circulação, máquina de eletrólise, máquina de enchimento automático, quadro elétrico, coletor, bypass da bomba de aquecimento e bomba de aquecimento. O filtro é item à parte, confirmar separadamente.
 - "As colagens exteriores estão todas" = ralo de fundo, vácuo, skimmer e retorno colados.
 - As colagens podem estar feitas dos dois lados (casa de máquinas e piscina) ou só de um lado: "colagens da piscina estão todas", "colagens da casa de máquinas estão todas" ou "estão todas as colagens" (os dois lados). Interpretar conforme o que ele disser e registar nas notas da piscina qual o lado feito.
+
+## Quem não tem conta GitHub
+1. Criar conta grátis em https://github.com/signup com o email que recebeu o convite de colaborador. Escolher nome de utilizador simples, password forte, confirmar o email com o código que o GitHub envia.
+2. Abrir o email de convite para o repositório Piscinas-GC e aceitar (Accept invitation).
+3. No Muse, ligar a conta GitHub nos conectores e selecionar o repositório xboltONE/Piscinas-GC.
+4. A partir daí, "carregar save" lê o save.txt e "atualiza o save" grava as alterações.
+Sem conta GitHub também dá para ver: o espaço carrega o save pelo link público, só não grava alterações no memory card; nesse caso gerar o código e enviar por WhatsApp a quem mantém o save.

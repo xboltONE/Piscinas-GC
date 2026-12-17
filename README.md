@@ -20,7 +20,7 @@ As modificações de interface também ficam registadas aqui, com um print atual
 Quem atualizar os dados gera um novo código e substitui o conteúdo de `save.txt` neste repositório (o Diego faz isso através do Amigo, dizendo "atualiza o save"). A data dentro do código decide qual versão é a mais recente. Antes de gravar, confirmar que o save publicado não é mais recente que o local.
 
 ## Interface atual (atualizar o teu espaço para ficar igual)
-- Página inicial: percentagem geral no topo; logo abaixo, botões pequenos de acesso rápido com o número de cada casa (1A a 11B), tocar num botão abre logo essa piscina. No telemóvel são 8 botões por linha (3 linhas, última centrada); em ecrãs maiores 11 por linha (2 linhas). Casas montadas a verde; casas com todos os pontos concluídos à espera de montagem a azul.
+- Página inicial: percentagem geral no topo; logo abaixo, botões pequenos de acesso rápido com o número de cada casa (1A a 11B), tocar num botão abre logo essa piscina. No telemóvel são 8 botões por linha (3 linhas, última centrada); em ecrãs maiores 11 por linha (2 linhas). Os botões têm cor pelo avanço, graduando ponto a ponto, com legenda pequena por baixo: vermelho perto dos 0%, laranja a caminho, amarelo com as etapas 1+2 feitas (~42%), verde-amarelado depois da etapa 3 (~66%), verde nos 100% montada.
 - Lista de piscinas em ordem numérica certinha: 1A, 1B, 2A, 2B, …, 9A, 9B, 10A, 10B, 11A, 11B. Os nomes são identidades, nunca posições: ordenar só a apresentação, nunca renomear casas por posição.
 - Área "Notas" ao lado de "Piscinas": mostra todas as notas de todas as casas, linha a linha, agrupadas por piscina, com filtro por piscina e procura por texto (ex.: "sobrando", "coletor"). Tocar no nome de uma casa nas notas abre essa piscina.
 - Em retrato no telemóvel nada transborda para o lado; notas longas truncadas nos cartões.
@@ -32,6 +32,7 @@ Quem atualizar os dados gera um novo código e substitui o conteúdo de `save.tx
 - Etapa 3, interior da casa de máquinas (7 pontos, na ordem dos furos): skimmer, ralo de fundo, vácuo, entrada de água quente, saída de água quente, retorno e esgoto.
 - Etapa 4, montagem dos equipamentos (8): filtro, bomba de circulação, máquina de eletrólise, máquina de enchimento automático, quadro elétrico, coletor, bypass da bomba de calor e bomba de aquecimento.
 Colagens: Falta/Feito. Equipamentos e fios: Falta, No local, Instalado. Casa concluída 100% só montada, pronta para encher, marcado manualmente, nunca automático.
+Percentagem com pesos pelo trabalho: colagem feita e equipamento instalado valem peso cheio (3), equipamento só "no local" vale um quarto disso (entregar não é instalar), fios valem menos (2) e a montagem final vale o dobro (6). Etapas 1+2 feitas ≈ 42–43%, etapas 1+2+3 ≈ 66%, tudo feito por montar ≈ 93%, só a montagem chega aos 100%. A mesma conta vale para cada casa, cartões, detalhe e total geral.
 Formato do código: `PISCINAS22.1.<checksum>.<base64 JSON sem padding>`, JSON `{v, at, m:[[nome,"etapa+tipo"]], p:[[nome, notas, estados, montada 0/1]]}`, estados f=falta, l=no local, i=instalado/feito; checksum FNV-1a 32-bit sobre a string base64. Saves antigos (modelos anteriores) continuam a carregar, convertidos.
 
 ## Prompt para criar/atualizar o espaço igual noutro Muse
